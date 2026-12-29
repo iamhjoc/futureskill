@@ -1,7 +1,3 @@
-
-
-Uploading question answer.mov…
-
 # SCORM Course Automation Toolkit
 
 > Browser-console utilities for inspecting and interacting with React-based SCORM course players.
