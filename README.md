@@ -276,7 +276,6 @@ for (const button of currentAccordions) {
 
 **Console floods with "Skipping hidden..."**
 → Expected for off-screen accordions; harmless.
-
 ---
 
 ## Contributing
@@ -284,9 +283,8 @@ for (const button of currentAccordions) {
 These scripts are intentionally small and dependency-free. If you extend them:
 
 1. Keep each script standalone (no imports, no build step).
-2. Preserve the single-IIFE structure.
-3. Document new selector assumptions in the script header.
-4. Prefer **feature detection** over hardcoded `WAIT` sleeps where possible.
+2. Document new selector assumptions in the script header.
+2. Prefer **feature detection** over hardcoded `WAIT` sleeps where possible.
 
 ---
 
